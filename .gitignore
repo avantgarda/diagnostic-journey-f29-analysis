@@ -1,6 +1,7 @@
 *
 !*/
 !/.gitignore
+!/LICENSE
 !/README.md
 !/METHODS.md
 !/pyproject.toml

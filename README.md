@@ -57,3 +57,9 @@ print("NumExpr", numexpr.get_num_threads())
 ```
 
 If you configure thread limits, set them before starting Python. The library build, operating system and hardware can also affect results. Eight threads alone cannot guarantee identical estimates on another system. The demonstration runs with synthetic data and can use the local defaults.
+
+## Licence and citation
+
+The [BSD 3-Clause licence](LICENSE) covers the analysis code, tests and synthetic demonstration. It grants no rights to the study data or the restricted data adapter. Third-party packages retain their own licences.
+
+If you use this code, please cite the [study protocol](https://doi.org/10.64898/2026.10.22.26366201) and report the Git revision you used.
