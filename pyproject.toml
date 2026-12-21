@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diagnostic-journey-f29-analysis"
+version = "0.1.0"
+description = "Longitudinal analysis of recorded diagnoses after unspecified psychosis (F29)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy>=1.24,<2.5", "pandas>=2,<3", "scipy>=1.10", "matplotlib>=3.7",
+  "openpyxl>=3.1", "lifelines>=0.27", "scikit-survival>=0.22",
+  "statsmodels>=0.14", "tableone>=0.9", "miceforest>=6,<7", "lightgbm>=4,<4.6",
+]
+
+[project.scripts]
+f29-demo = "f29.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,13 @@
+*
+!*/
+!/.gitignore
+!/README.md
+!/METHODS.md
+!/pyproject.toml
+!/src/f29/*.py
+!/tests/test_*.py
+__pycache__/
+.venv/
+build/
+dist/
+Results/
