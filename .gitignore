@@ -2,6 +2,7 @@
 !*/
 !/.gitignore
 !/LICENSE
+!/CITATION.cff
 !/README.md
 !/METHODS.md
 !/pyproject.toml

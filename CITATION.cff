@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the software and the study protocol below. Report the Git
+  revision you used alongside the software version.
+type: software
+title: "Diagnostic trajectories after unspecified psychosis (F29)"
+authors:
+  - given-names: Eoin
+    family-names: Gogarty
+    orcid: "https://orcid.org/0000-0003-4137-4220"
+    affiliation: "Institute of Psychiatry, Psychology & Neuroscience, King's College London"
+version: "0.1.0"
+license: BSD-3-Clause
+abstract: >-
+  Python software for analysing the time from a first recorded diagnosis
+  of unspecified psychosis (ICD-10 F29) to a specific diagnosis, with
+  discharge and death as competing events. Secondary analyses compare
+  diagnoses, treatment and service use at one and four years and explore
+  all-cause mortality. A synthetic cohort demonstrates the workflow
+  without access to clinical records.
+keywords:
+  - psychiatric epidemiology
+  - psychosis
+  - diagnostic stability
+  - electronic health records
+  - competing risks
+  - Python
+references:
+  - type: article
+    status: preprint
+    title: >-
+      Protocol for: Diagnostic trajectories of patients receiving unspecified
+      psychosis-spectrum diagnoses – A retrospective, longitudinal,
+      register-based study in a large UK secondary mental healthcare
+      service from 2007–2024
+    authors:
+      - given-names: Eoin
+        family-names: Gogarty
+        orcid: "https://orcid.org/0000-0003-4137-4220"
+      - given-names: Cameron
+        family-names: Watson
+        orcid: "https://orcid.org/0000-0003-2346-4636"
+      - given-names: Maximin
+        family-names: Lange
+        orcid: "https://orcid.org/0000-0002-6253-8741"
+      - given-names: Ben
+        family-names: Carter
+        orcid: "https://orcid.org/0000-0003-0318-8865"
+      - given-names: Sameer
+        family-names: Jauhar
+        orcid: "https://orcid.org/0000-0002-3878-3659"
+      - given-names: Robin
+        family-names: Murray
+        orcid: "https://orcid.org/0000-0003-0829-0519"
+      - given-names: Robert
+        family-names: Stewart
+        orcid: "https://orcid.org/0000-0002-4435-6397"
+      - given-names: Matthew
+        family-names: Broadbent
+      - given-names: Samuel
+        family-names: Swidzinski
+        orcid: "https://orcid.org/0000-0001-5782-1289"
+      - given-names: Katherine
+        family-names: Beck
+        orcid: "https://orcid.org/0000-0003-2769-8237"
+      - given-names: Ana Rita
+        family-names: Moura
+      - given-names: Fiona
+        family-names: Gaughran
+        orcid: "https://orcid.org/0000-0001-7414-5569"
+    journal: medRxiv
+    year: 2026
+    date-published: "2026-10-24"
+    version: "1"
+    doi: "10.64898/2026.10.22.26366201"
